@@ -18,3 +18,8 @@ CompTIA A+ and ITIL Foundation-certified service technician building an AI-assis
 Classical NLP, retrieval, explainable decision systems, software testing, Python, API architecture and responsible AI. These are AI-assisted educational prototypes with synthetic examples and transparent limitations, not connected production systems.
 
 Interested in entry-level applied AI, IT automation, AI support and software development roles.
+
+
+### Backend engineering
+
+- [Portfolio Retrieval API](https://github.com/obj33/ai-portfolio-api) — local Python HTTP API for Relay and MotorLens, BM25 ranking, SQLite, token authentication, 14 passing tests and a verified Docker build in GitHub Actions. The hosted demos remain browser-local; no live API or LLM is connected.
