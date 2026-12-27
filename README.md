@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Oussama
 
-<!--
-**obj33/obj33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CompTIA A+ and ITIL Foundation-certified service technician building an AI-assisted applied AI and IT automation portfolio.
 
-Here are some ideas to get you started:
+**[View my live portfolio](https://obj33.github.io/ai-portfolio/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected projects
+
+- [Relay — IT help desk](https://github.com/obj33/ai-it-helpdesk) · [Live demo](https://obj33.github.io/ai-it-helpdesk/)
+- [MotorLens — vehicle diagnostics](https://github.com/obj33/ai-vehicle-diagnostic-assistant) · [Live demo](https://obj33.github.io/ai-vehicle-diagnostic-assistant/)
+- [Atlas — document analysis](https://github.com/obj33/ai-document-analyst) · [Live demo](https://obj33.github.io/ai-document-analyst/)
+- [Sentinel — defensive security](https://github.com/obj33/ai-cybersecurity-analyst) · [Live demo](https://obj33.github.io/ai-cybersecurity-analyst/)
+
+- [Harbor — customer support](https://github.com/obj33/ai-customer-service-agent) · [Live demo](https://obj33.github.io/ai-customer-service-agent/)
+
+### Learning focus
+
+Classical NLP, retrieval, explainable decision systems, software testing, Python, API architecture and responsible AI. These are AI-assisted educational prototypes with synthetic examples and transparent limitations, not connected production systems.
+
+Interested in entry-level applied AI, IT automation, AI support and software development roles.
